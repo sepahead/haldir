@@ -139,7 +139,7 @@
   "ecosystem": [
     {
       "repository": "sepahead/NCP",
-      "relation": "commander adapter pinned to the 1.0.0-rc.1 candidate 2819dae"
+      "relation": "active Gate commander adapter pinned to 1.0.0-rc.1 candidate 2819dae; additive experimental haldir-ncp2 crate pinned to NCP 2 revision 7 (2.0.0-rc.7) at 51de40f"
     },
     {
       "repository": "sepahead/galadriel",

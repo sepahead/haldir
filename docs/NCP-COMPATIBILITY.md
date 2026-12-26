@@ -1,7 +1,26 @@
 # NCP compatibility
 
 Haldir's stable contracts contain semantic Haldir fields, not NCP-generated
-structs. Only `haldir-ncp10` is aware of NCP wire semantics.
+structs. Only `haldir-ncp10` (active epoch-21 wire-1.0 adapter) and
+`haldir-ncp2` (experimental additive NCP 2 adapter) are aware of NCP wire
+semantics.
+
+## Experimental additive NCP 2 boundary (checked 2026-12-27)
+
+`crates/haldir-ncp2` adds an experimental NCP 2 command contract, adapter, and
+in-process reference-plant handler pinned to `sepahead-ncp-core` `2.0.0-rc.7`
+(specification revision 7, commit `51de40f4ba00d39da3d9f55898903bb7bde256dd`).
+Its closed contract (`haldir.plant_command`, version `1.0.0`, operation
+`apply_command`) carries exact integer millimeter-per-second velocities, exact
+decimal-encoded 64-bit nanosecond timestamps, and the wire-bound `source_key`,
+and returns explicit non-physical disposition receipts
+(`applied_to_physical_plant: false`).
+
+Haldir's active P0 `haldir-gate`, `haldir-ncp10`, and `haldir-transport-zenoh`
+stay pinned to NCP `1.0.0-rc.1` (`2819dae`) under signed lineage epoch 21.
+Retiring `haldir-ncp10` or moving `tools/pins.toml` requires an owner-approved
+epoch-22 lineage transition and an upstream NCP 2 authority profile.
+Independent qualification of `haldir-ncp2` remains **NOT RUN**.
 
 ## Current provider boundary (checked 2026-10-01)
 
