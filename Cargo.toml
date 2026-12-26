@@ -9,6 +9,7 @@ members = [
     "crates/haldir-policy-native",
     "crates/haldir-admission",
     "crates/haldir-ncp10",
+    "crates/haldir-ncp2",
     "crates/haldir-reference-plant",
     "crates/haldir-evidence",
     "crates/haldir-durable",
@@ -41,6 +42,7 @@ haldir-state = { path = "crates/haldir-state" }
 haldir-policy-native = { path = "crates/haldir-policy-native" }
 haldir-admission = { path = "crates/haldir-admission" }
 haldir-ncp10 = { path = "crates/haldir-ncp10" }
+haldir-ncp2 = { path = "crates/haldir-ncp2" }
 haldir-reference-plant = { path = "crates/haldir-reference-plant" }
 haldir-evidence = { path = "crates/haldir-evidence" }
 haldir-durable = { path = "crates/haldir-durable" }
@@ -57,6 +59,9 @@ rustix = { version = "=1.1.4", default-features = false, features = ["std", "fs"
 # Exact upstream NCP release implementation. Its key builder is always used by
 # the transport crate; full frame conformance remains off by default elsewhere.
 ncp-core = { version = "=1.0.0-rc.1", git = "https://github.com/sepahead/NCP", rev = "2819dae3b6338bb1df6d105ebb5b7433936a993d", default-features = false }
+# Experimental additive NCP 2 core SDK (revision 7, 2.0.0-rc.7) used only by
+# `haldir-ncp2`. Active P0 Gate and transport stay pinned to `ncp-core` above.
+sepahead-ncp-core = { version = "=2.0.0-rc.7", git = "https://github.com/sepahead/NCP", rev = "51de40f4ba00d39da3d9f55898903bb7bde256dd" }
 serde_json = { version = "1.0" }
 hmac = { version = "0.12.1", default-features = false }
 tokio = { version = "1", default-features = false, features = ["sync"] }

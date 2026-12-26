@@ -126,7 +126,7 @@ The off-by-default `real-ncp` feature validates exact compact JSON against that 
 
 | Project or input | Intended role | Current Haldir boundary |
 | --- | --- | --- |
-| [NCP](https://github.com/sepahead/NCP) | Typed command and transport contract | Native wire-1.0 adapter with a Gate-issued authority lease; no qualified native-local gate |
+| [NCP](https://github.com/sepahead/NCP) | Typed command and transport contract | Active Gate stays on wire-1.0 (`haldir-ncp10`, `2819dae`); additive `haldir-ncp2` crate targets NCP 2 (`2.0.0-rc.7`, `51de40f`) for in-process reference-plant exchanges |
 | [Engram (private source)](https://github.com/sepahead/Paper2Brain) / NEST | External signed-intent controller | Private repository access is required. No integrated neural producer or behavioral backend-conformance result |
 | [CREBAIN](https://github.com/sepahead/crebain) | External plant and application owner | No qualified Haldir plant-side integration or actuator-bypass closure |
 | [Galadriel](https://github.com/sepahead/galadriel) | Prospective advisory evidence producer | No runtime edge; a verdict cannot grant or widen authority |

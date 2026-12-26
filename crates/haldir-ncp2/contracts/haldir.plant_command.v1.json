@@ -1,0 +1,109 @@
+{
+  "ncp_contract": 1,
+  "application": "haldir.plant_command",
+  "version": "1.0.0",
+  "operations": {
+    "apply_command": {
+      "ncp.reasons": [
+        "invalid_action",
+        "invalid_frame_id",
+        "invalid_validity",
+        "lease_expired",
+        "lease_term_regression",
+        "session_mismatch",
+        "stale_sequence"
+      ],
+      "ncp.schema": {
+        "request": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "session_id",
+            "session_generation",
+            "stream_epoch",
+            "stream_seq",
+            "source_key",
+            "source_stream_epoch",
+            "source_stream_seq",
+            "frame_id",
+            "gate_t_ns",
+            "source_t_ns",
+            "action_kind",
+            "velocity_mm_s",
+            "effective_validity_ms",
+            "authority"
+          ],
+          "properties": {
+            "session_id": {"type": "string", "minLength": 1, "maxLength": 64},
+            "session_generation": {"type": "string", "minLength": 36, "maxLength": 36},
+            "stream_epoch": {"type": "string", "minLength": 36, "maxLength": 36},
+            "stream_seq": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+            "source_key": {"type": "string", "minLength": 1, "maxLength": 256},
+            "source_stream_epoch": {"type": "string", "minLength": 36, "maxLength": 36},
+            "source_stream_seq": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+            "frame_id": {"type": "string", "minLength": 1, "maxLength": 128},
+            "gate_t_ns": {"type": "string", "minLength": 1, "maxLength": 20},
+            "source_t_ns": {"type": "string", "minLength": 1, "maxLength": 20},
+            "action_kind": {"type": "string", "enum": ["HOLD", "VELOCITY_LOCAL_NED"]},
+            "velocity_mm_s": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {"type": "integer", "minimum": -2147483648, "maximum": 2147483647}
+            },
+            "effective_validity_ms": {"type": "integer", "minimum": 1, "maximum": 60000},
+            "authority": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "authority_term",
+                "lease_id",
+                "issuer_principal",
+                "holder_principal",
+                "holder_entity",
+                "issued_at_utc_ms",
+                "expires_at_utc_ms"
+              ],
+              "properties": {
+                "authority_term": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+                "lease_id": {"type": "string", "minLength": 36, "maxLength": 36},
+                "issuer_principal": {"type": "string", "minLength": 1, "maxLength": 64},
+                "holder_principal": {"type": "string", "minLength": 1, "maxLength": 64},
+                "holder_entity": {"type": "string", "minLength": 1, "maxLength": 64},
+                "issued_at_utc_ms": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+                "expires_at_utc_ms": {"type": "integer", "minimum": 1, "maximum": 9007199254740991}
+              }
+            }
+          }
+        },
+        "result": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "disposition",
+            "applied_to_physical_plant",
+            "request_digest",
+            "session_id",
+            "session_generation",
+            "stream_epoch",
+            "stream_seq",
+            "authority_term",
+            "effective_validity_ms"
+          ],
+          "properties": {
+            "disposition": {"type": "string", "const": "accepted_reference_model"},
+            "applied_to_physical_plant": {"type": "boolean", "const": false},
+            "request_digest": {"type": "string", "minLength": 64, "maxLength": 64},
+            "session_id": {"type": "string", "minLength": 1, "maxLength": 64},
+            "session_generation": {"type": "string", "minLength": 36, "maxLength": 36},
+            "stream_epoch": {"type": "string", "minLength": 36, "maxLength": 36},
+            "stream_seq": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+            "authority_term": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+            "effective_validity_ms": {"type": "integer", "minimum": 1, "maximum": 60000}
+          }
+        }
+      }
+    }
+  },
+  "streams": {}
+}
