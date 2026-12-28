@@ -94,7 +94,8 @@
       "when": "the TLA+ model or its runner changes; needs the verified pinned inputs",
       "command": "just formal-offline",
       "cost": "medium"
-    }
+    },
+    {"id": "zoom-figures", "when": "README.md, a README figure source, assets/zoom.svg or assets/figures/ changes", "command": "python3 -IBS scripts/zoom_figures.py --check", "cost": "fast"}
   ],
   "generated": [
     {
@@ -108,7 +109,8 @@
     {
       "path": "tools/interop/vectors.json",
       "regenerate": "cargo run -p haldir-crypto --example emit_interop_vectors"
-    }
+    },
+    {"path": "assets/figures/", "regenerate": "python3 scripts/zoom_figures.py --write (needs rsvg-convert and Pillow); README zoom buttons open these opaque PNGs"}
   ],
   "frozen": [
     {

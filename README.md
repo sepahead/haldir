@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-<p align="center"><a href="assets/archive/logos/README.md">Logo design archive</a></p>
-
 # Haldir Gate
 
 **Authorization for one new command, with evidence for each observed stage.**
@@ -54,6 +52,8 @@ P1, P2, and P3 remain unimplemented as complete compositions.
   <source media="(max-width: 640px)" srcset="assets/authorization-flow-mobile.svg">
   <img src="assets/authorization-flow.svg" width="1200" alt="A signed controller intent and independent authority enter Gate. Policy and a final recheck permit a fresh Gate-owned command. Journal evidence precedes publication. Delivery and application remain separate observations.">
 </picture>
+
+<a href="https://raw.githubusercontent.com/sepahead/haldir/main/assets/figures/authorization-flow.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
 
 **Text alternative.** Gate validates bounded intent bytes, signature, scope, replay, and trusted-state freshness.
 Its pure policy returns `ALLOW`, `DENY`, or `ERROR`.
@@ -142,6 +142,8 @@ record may vary, and it would still have no policy or command capability
 (`CL-PID-RECORD-BOUNDARY-01`).
 
 [![Galadriel research evidence is separated from Haldir's independent command-authorization conjunction by a testable noninterference boundary](docs/assets/galadriel-pid-advisory-boundary.svg)](docs/assets/galadriel-pid-advisory-boundary.svg)
+
+<a href="https://raw.githubusercontent.com/sepahead/haldir/main/assets/figures/galadriel-pid-advisory-boundary.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
 
 [The Galadriel PID advisory contract](docs/GALADRIEL-PID-ADVISORY-CONTRACT.md)
 defines the fixed-target categorical MGW study, method-eligibility matrix,
