@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-labelledby="title description" xml:lang="en">
+<title id="title">Haldir: command authorization and publication evidence</title>
+<desc id="description">Gate checks a signed controller intent against independent authority and trusted state. ALLOW can authorize a new Gate-owned command. DENY and ERROR create no new command. The journal-bound composition reserves before mutation, syncs decision and PublishCalled, then rechecks and invokes once. Local success is not delivery or application. Recovery of a dangling called boundary records UnknownAfterPublish and blocks new decisions. P0 plant events are simulation model values.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L8 5L1 9" fill="none" stroke="#916400" stroke-width="2.2"/></marker>
+</defs>
+<rect width="1200" height="1200" fill="#F7F3E9"/>
+<rect width="1200" height="146" fill="#EFE9DB"/>
+<line x1="0" y1="146" x2="1200" y2="146" stroke="#D2E0E2" stroke-width="1.6"/>
+<line x1="48" y1="146" x2="256" y2="146" stroke="#B28218" stroke-width="4"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" fill="#2C3E50">
+<text x="48" y="45" font-size="16" fill="#1F6968" font-weight="650">HALDIR  /  AUTHORIZATION REFERENCE</text>
+<text x="48" y="90" font-size="34" fill="#1F3F60" font-weight="650">Authorize a new command. Preserve each observed stage.</text>
+<text x="48" y="125" font-size="18" fill="#455666" font-weight="400">P0 in-process reference · separately bounded live primitives · release NO_GO</text>
+<text x="48" y="186" font-size="18" fill="#1F6968" font-weight="650">01  COMMAND CREATION</text>
+<rect x="48" y="210" width="320" height="220" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="70" y="246" font-size="22" fill="#916400" font-weight="650">Separate inputs</text>
+<text x="70" y="282" font-size="19" fill="#2C3E50" font-weight="400">Controller: signed intent</text>
+<text x="70" y="311" font-size="19" fill="#2C3E50" font-weight="400">Independent authority</text>
+<text x="70" y="340" font-size="19" fill="#2C3E50" font-weight="400">Trusted state snapshot</text>
+<text x="70" y="369" font-size="19" fill="#2C3E50" font-weight="400">Explicit clocks and scope</text>
+<rect x="440" y="210" width="320" height="220" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="462" y="246" font-size="22" fill="#916400" font-weight="650">Gate checks</text>
+<text x="462" y="282" font-size="19" fill="#2C3E50" font-weight="400">Bytes, signer, lease, replay</text>
+<text x="462" y="311" font-size="19" fill="#2C3E50" font-weight="400">Fresh state + pure policy</text>
+<text x="462" y="340" font-size="19" fill="#2C3E50" font-weight="400">Final authority recheck</text>
+<text x="462" y="369" font-size="19" fill="#2C3E50" font-weight="400">No forwarded command</text>
+<rect x="832" y="210" width="320" height="220" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="854" y="246" font-size="22" fill="#916400" font-weight="650">Closed outcomes</text>
+<text x="854" y="282" font-size="19" fill="#2C3E50" font-weight="400">ALLOW → fresh Gate frame</text>
+<text x="854" y="311" font-size="19" fill="#2C3E50" font-weight="400">DENY or ERROR → no frame</text>
+<text x="854" y="340" font-size="19" fill="#2C3E50" font-weight="400">HOLD needs its own ALLOW</text>
+<text x="854" y="369" font-size="19" fill="#2C3E50" font-weight="400">No automatic stop action</text>
+<path d="M368 320H434" fill="none" stroke="#916400" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M760 320H826" fill="none" stroke="#916400" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="48" y="467" font-size="20" fill="#1F3F60" font-weight="500">A command is not an application receipt. A denied new intent does not cancel an older command.</text>
+<text x="48" y="514" font-size="18" fill="#1F6968" font-weight="650">02  JOURNAL-BOUND PUBLICATION ORDER</text>
+<rect x="48" y="542" width="320" height="205" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="70" y="578" font-size="22" fill="#916400" font-weight="650">1  Reserve and prepare</text>
+<text x="70" y="614" font-size="19" fill="#2C3E50" font-weight="400">Quota before decision</text>
+<text x="70" y="643" font-size="19" fill="#2C3E50" font-weight="400">Exact output stays private</text>
+<text x="70" y="672" font-size="19" fill="#2C3E50" font-weight="400">Receipt joins exact frame</text>
+<text x="70" y="701" font-size="19" fill="#2C3E50" font-weight="400">Reservation is not I/O</text>
+<rect x="440" y="542" width="320" height="205" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="462" y="578" font-size="22" fill="#916400" font-weight="650">2  Record before exposure</text>
+<text x="462" y="614" font-size="19" fill="#2C3E50" font-weight="400">Sync signed decision</text>
+<text x="462" y="643" font-size="19" fill="#2C3E50" font-weight="400">Sync linked PublishCalled</text>
+<text x="462" y="672" font-size="19" fill="#2C3E50" font-weight="400">No frame access yet</text>
+<text x="462" y="701" font-size="19" fill="#2C3E50" font-weight="400">Called ≠ invocation proof</text>
+<rect x="832" y="542" width="320" height="205" rx="16" fill="#FCFBF7" stroke="#916400" stroke-width="1.6"/>
+<text x="854" y="578" font-size="22" fill="#916400" font-weight="650">3  Recheck and invoke</text>
+<text x="854" y="614" font-size="19" fill="#2C3E50" font-weight="400">Authority, state, time</text>
+<text x="854" y="643" font-size="19" fill="#2C3E50" font-weight="400">Remaining validity horizon</text>
+<text x="854" y="672" font-size="19" fill="#2C3E50" font-weight="400">Expose exact frame once</text>
+<text x="854" y="701" font-size="19" fill="#2C3E50" font-weight="400">One publisher invocation</text>
+<path d="M368 638H434" fill="none" stroke="#916400" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M760 638H826" fill="none" stroke="#916400" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="48" y="792" width="528" height="165" rx="16" fill="#EAF4F3" stroke="#1F6968" stroke-width="1.6"/>
+<text x="70" y="828" font-size="22" fill="#1F6968" font-weight="650">Observed local return</text>
+<text x="70" y="864" font-size="19" fill="#2C3E50" font-weight="400">PublishReturnedOk records local Ok only.</text>
+<text x="70" y="893" font-size="19" fill="#2C3E50" font-weight="400">Every invoked live publication is terminal.</text>
+<text x="70" y="922" font-size="19" fill="#2C3E50" font-weight="400">Delivery and application remain unobserved.</text>
+<rect x="624" y="792" width="528" height="165" rx="16" fill="#F8ECEA" stroke="#743E37" stroke-width="1.6"/>
+<text x="646" y="828" font-size="22" fill="#743E37" font-weight="650">Missing supported terminal</text>
+<text x="646" y="864" font-size="19" fill="#2C3E50" font-weight="400">Recovery of dangling PublishCalled:</text>
+<text x="646" y="893" font-size="19" fill="#743E37" font-weight="600">UnknownAfterPublish</text>
+<text x="646" y="922" font-size="19" fill="#2C3E50" font-weight="400">Do not infer success, failure, or non-delivery.</text>
+<text x="48" y="1002" font-size="20" fill="#1F3F60" font-weight="500">Recovered called-or-later history blocks new decisions. Authenticated restart clearance is not implemented.</text>
+<rect x="48" y="1030" width="1104" height="125" rx="16" fill="#EFE9DB" stroke="#596A73" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="70" y="1066" font-size="22" fill="#1F3F60" font-weight="650">Plant evidence belongs to the plant</text>
+<text x="70" y="1102" font-size="19" fill="#2C3E50" font-weight="400">Received → validated → accepted → selected → applied → observed.</text>
+<text x="70" y="1131" font-size="19" fill="#596A73" font-weight="400">P0 records simulation model values. No qualified live plant application is claimed.</text>
+</g></svg>

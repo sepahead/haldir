@@ -49,8 +49,11 @@ P1, P2, and P3 remain unimplemented as complete compositions.
 ## How an intent becomes a command
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/authorization-flow-mobile.svg">
-  <img src="assets/authorization-flow.svg" width="1200" alt="A signed controller intent and independent authority enter Gate. Policy and a final recheck permit a fresh Gate-owned command. Journal evidence precedes publication. Delivery and application remain separate observations.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/authorization-flow-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/authorization-flow.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 640px)" srcset="assets/authorization-flow-mobile-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/authorization-flow-light.svg">
+  <img src="assets/authorization-flow-light.svg" width="1200" alt="A signed controller intent and independent authority enter Gate. Policy and a final recheck permit a fresh Gate-owned command. Journal evidence precedes publication. Delivery and application remain separate observations.">
 </picture>
 
 <a href="https://raw.githubusercontent.com/sepahead/haldir/main/assets/figures/authorization-flow.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
@@ -61,8 +64,8 @@ Only `ALLOW` can reach fresh command construction and the final publication chec
 In the journal-bound composition, signed evidence is locally sync-confirmed before exact output bytes reach the publisher.
 The plant owns its later receipt, application, and response observations.
 
-[Wide SVG](assets/authorization-flow.svg) · [Mobile SVG](assets/authorization-flow-mobile.svg) ·
-[Direct vector](https://raw.githubusercontent.com/sepahead/haldir/main/assets/authorization-flow.svg) ·
+[Wide SVG (light)](assets/authorization-flow-light.svg) · [Wide SVG (dark)](assets/authorization-flow.svg) · [Mobile SVG (light)](assets/authorization-flow-mobile-light.svg) · [Mobile SVG (dark)](assets/authorization-flow-mobile.svg) ·
+[Direct vector](https://raw.githubusercontent.com/sepahead/haldir/main/assets/authorization-flow-light.svg) ·
 [Workflow and mathematics](docs/WORKFLOWS.md)
 
 Open the direct vector in a browser when the repository preview is too small.
@@ -141,7 +144,13 @@ separately reviewed schema and separately authorized audit writer; only its audi
 record may vary, and it would still have no policy or command capability
 (`CL-PID-RECORD-BOUNDARY-01`).
 
-[![Galadriel research evidence is separated from Haldir's independent command-authorization conjunction by a testable noninterference boundary](docs/assets/galadriel-pid-advisory-boundary.svg)](docs/assets/galadriel-pid-advisory-boundary.svg)
+<a href="docs/assets/galadriel-pid-advisory-boundary.svg">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/galadriel-pid-advisory-boundary-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/galadriel-pid-advisory-boundary.svg">
+  <img src="docs/assets/galadriel-pid-advisory-boundary.svg" width="1200" alt="Galadriel research evidence is separated from Haldir's independent command-authorization conjunction by a testable noninterference boundary">
+</picture>
+</a>
 
 <a href="https://raw.githubusercontent.com/sepahead/haldir/main/assets/figures/galadriel-pid-advisory-boundary.png"><img src="assets/zoom.svg" alt="Zoom in" width="100" height="28"></a>
 

@@ -1,4 +1,4 @@
 # base: https://raw.githubusercontent.com/sepahead/haldir/main/
 image	height	source	source_sha256
-authorization-flow.png	2304	assets/authorization-flow.svg	3a4cd962402a4b48f09ba4e5adbb1675e3b95876fece6f2165cbb43be1192f5e
+authorization-flow.png	2304	assets/authorization-flow-light.svg	0f4d4616729fd7dcdceaa890642bf2ae71d9bed16e60a677ed2cd3758bbfeb68
 galadriel-pid-advisory-boundary.png	2048	docs/assets/galadriel-pid-advisory-boundary.svg	11883c124fed633d7f24bed8c8f489f68fc7df1080c534da91ef8dcaba6dd008
